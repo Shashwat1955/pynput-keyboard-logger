@@ -1,3 +1,6 @@
+This project helped me understand system-level event monitoring
+and defensive security concepts.
+
 \# PyKey – Keyboard Listener (Learning Project)
 
 
